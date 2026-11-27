@@ -31,6 +31,8 @@ for f in link.sh guard.sh encode.py; do
   curl -fsSL "https://raw.githubusercontent.com/nomadesagency/hafiza-senkron/main/memory-sync/$f" -o ".claude/memory-sync/$f"
 done
 ```
+Bu talimatı `hafiza-senkron` plugin'i üzerinden açtıysan indirme yapma: plugin kökündeki `memory-sync/` klasöründen aynı üç dosyayı `.claude/memory-sync/` klasörüne kopyala.
+
 Üç dosyayı da oku ve bana tek cümleyle ne yaptıklarını söyle. Beklenmedik bir şey görürsen (dosya silme, ağ isteği, proje dışına yazma) dur.
 
 ## Adım 4 · Yolları karşılaştır

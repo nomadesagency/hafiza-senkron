@@ -2,7 +2,8 @@
 # hafiza-senkron · link.sh
 #
 # One-time setup, once per machine. Claude Code writes project memory to
-# ~/.claude/projects/<encoded-project-path>/memory/, which lives only on this
+# ~/.claude/projects/<encoded-project-path>/memory/ (or under $CLAUDE_CONFIG_DIR
+# when that is set), which lives only on this
 # machine. This script makes that path a symlink to a "memory" folder inside
 # your project. When the project sits in a synced folder (Google Drive,
 # Dropbox, iCloud Drive, OneDrive), every machine shares the same memory.
@@ -41,7 +42,7 @@ if top="$(git -C "$ROOT" rev-parse --show-toplevel 2>/dev/null)"; then KEY="$top
 ENCODED="$(python3 "$SCRIPT_DIR/encode.py" "$KEY")"
 
 REAL="$KEY/memory"
-LOCAL="${LOCAL_OVERRIDE:-$HOME/.claude/projects/$ENCODED/memory}"
+LOCAL="${LOCAL_OVERRIDE:-${CLAUDE_CONFIG_DIR:-$HOME/.claude}/projects/$ENCODED/memory}"
 STAMP="$(hostname -s 2>/dev/null || echo machine)-$(date +%Y%m%d-%H%M%S)"
 
 echo "Project      : $KEY"

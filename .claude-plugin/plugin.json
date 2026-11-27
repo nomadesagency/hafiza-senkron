@@ -1,0 +1,10 @@
+{
+  "name": "hafiza-senkron",
+  "version": "1.0.0",
+  "description": "Claude Code proje hafızasını bulut klasörü (Google Drive, Dropbox, iCloud Drive, OneDrive) üzerinden bütün bilgisayarlarında aynı tutar. Shares Claude Code project memory across your machines through a synced folder.",
+  "author": { "name": "Nomades Agency", "url": "https://nomadesagency.com" },
+  "homepage": "https://github.com/nomadesagency/hafiza-senkron",
+  "repository": "https://github.com/nomadesagency/hafiza-senkron",
+  "license": "MIT",
+  "keywords": ["memory", "sync", "google-drive", "dropbox", "icloud", "onedrive"]
+}

@@ -13,7 +13,7 @@ ROOT="${CLAUDE_PROJECT_DIR:-$(cd "$SCRIPT_DIR/../.." && pwd)}"
 KEY="$ROOT"
 if top="$(git -C "$ROOT" rev-parse --show-toplevel 2>/dev/null)"; then KEY="$top"; fi
 ENCODED="$(python3 "$SCRIPT_DIR/encode.py" "$KEY")"
-PROJECTS="$HOME/.claude/projects"
+PROJECTS="${CLAUDE_CONFIG_DIR:-$HOME/.claude}/projects"
 LOCAL="$PROJECTS/$ENCODED/memory"
 REAL="$KEY/memory"
 HEADER="MEMORY SYNC (hafiza-senkron): tell the user about these at the start of your reply:"

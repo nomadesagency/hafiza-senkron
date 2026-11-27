@@ -1,0 +1,16 @@
+{
+  "name": "hafiza-senkron",
+  "owner": { "name": "Nomades Agency", "url": "https://nomadesagency.com" },
+  "metadata": {
+    "description": "Claude Code proje hafızasını bütün bilgisayarlarında aynı tutar.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hafiza-senkron",
+      "source": "./",
+      "description": "Claude Code proje hafızasını bulut klasörü üzerinden bütün bilgisayarlarında aynı tutar.",
+      "version": "1.0.0"
+    }
+  ]
+}
